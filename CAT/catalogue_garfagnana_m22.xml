@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<q:quakeml xmlns="http://quakeml.org/xmlns/bed/1.2" xmlns:q="http://quakeml.org/xmlns/quakeml/1.2">
+  <eventParameters publicID="smi:local/e9e13688-97b4-41ec-9d16-5b9ade328f68">
+    <event publicID="smi:webservices.ingv.it/fdsnws/event/1/query?eventId=44880101">
+      <preferredOriginID>smi:local/c9b5a4cc-3a87-4e58-ad4b-5d92659b83e0</preferredOriginID>
+      <preferredMagnitudeID>smi:local/52cbc6cc-2eb9-4216-b833-266053b272b8</preferredMagnitudeID>
+      <type>earthquake</type>
+      <description>
+        <text>1 km N Castelnuovo di Garfagnana (LU)</text>
+      </description>
+      <origin publicID="smi:local/c9b5a4cc-3a87-4e58-ad4b-5d92659b83e0">
+        <time>
+          <value>2026-02-12T22:37:25.670000Z</value>
+        </time>
+        <latitude>
+          <value>44.117</value>
+        </latitude>
+        <longitude>
+          <value>10.411</value>
+        </longitude>
+        <depth>
+          <value>8000.0</value>
+        </depth>
+        <creationInfo>
+          <agencyID>INGV</agencyID>
+        </creationInfo>
+      </origin>
+      <magnitude publicID="smi:local/52cbc6cc-2eb9-4216-b833-266053b272b8">
+        <mag>
+          <value>2.2</value>
+        </mag>
+        <type>ML</type>
+        <originID>smi:local/c9b5a4cc-3a87-4e58-ad4b-5d92659b83e0</originID>
+      </magnitude>
+    </event>
+  </eventParameters>
+</q:quakeml>
