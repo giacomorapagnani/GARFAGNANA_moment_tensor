@@ -1,8 +1,12 @@
+# POPM pick P to be checked (-), possible None
+# ZCCA pick P to be checked (+), blacklist
+# ERBM pick P to be checked (-)
+
 # < 50 m
 UP03
 FIVI
 PLMA
-# POPM pick P + [<1 Hz, off] (maybe - [>1 Hz, off]) 
+ZCCA
 # > 50 km
 GRAM
 NEVI
