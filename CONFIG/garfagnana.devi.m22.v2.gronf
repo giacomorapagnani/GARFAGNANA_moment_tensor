@@ -1,7 +1,9 @@
 # Garfagnana config file for m22
 # near stations (local velocity model: garfagnana_near)
 #   polarities
-#   td: 1.0 - 2.5
+#   td: 1.0 - 3.0
+#   narrower time window : [P-0.5 ; S + 0.5]
+
 --- !grond.Config
 rundir_template: runs/${problem_name}.grun
 dataset_config: !grond.DatasetConfig
@@ -37,17 +39,17 @@ target_groups:
   exclude: []
   misfit_config: !grond.WaveformMisfitConfig
     fmin: 1.0
-    fmax: 2.5
+    fmax: 3.0
     ffactor: 1.25
     domain: 'time_domain'
     norm_exponent: 1
     tmin: '{stored:P}-0.5'
-    tmax: '{stored:S}+1.5'
+    tmax: '{stored:S}+0.5'
     tautoshift_max: 1.0
     autoshift_penalty_max: 0.2
 
 problem_config: !grond.CMTProblemConfig
-  name_template: cmt_devi_m22${event_name}
+  name_template: cmt_devi_m22_v2_${event_name}
   norm_exponent: 2
   ranges:
     depth: 5000 .. 12000
